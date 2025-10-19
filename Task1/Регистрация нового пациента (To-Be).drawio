@@ -1,0 +1,87 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/28.0.6 Chrome/138.0.7204.100 Electron/37.2.3 Safari/537.36" version="28.0.6">
+  <diagram name="Page-1" id="vtw-axa0w4dSh_exzMwS">
+    <mxGraphModel dx="2132" dy="1324" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="wuVq5oLKL7Pe9Ko5TpLM-1" value="Система &#39;Медикаменте&#39; (To-Be)" style="whiteSpace=wrap;strokeWidth=2;verticalAlign=top;" vertex="1" parent="1">
+          <mxGeometry x="20" y="286" width="567" height="364" as="geometry" />
+        </mxCell>
+        <mxCell id="wuVq5oLKL7Pe9Ko5TpLM-2" value="Внешние субъекты" style="whiteSpace=wrap;strokeWidth=2;verticalAlign=top;" vertex="1" parent="1">
+          <mxGeometry x="106" y="20" width="358" height="212" as="geometry" />
+        </mxCell>
+        <mxCell id="wuVq5oLKL7Pe9Ko5TpLM-3" value="Patient" style="rounded=1;arcSize=20;strokeWidth=2" vertex="1" parent="1">
+          <mxGeometry x="250" y="45" width="81" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="wuVq5oLKL7Pe9Ko5TpLM-4" value="Patient Portal API" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="198" y="153" width="185" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="wuVq5oLKL7Pe9Ko5TpLM-5" value="Keycloak IdP" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="115" y="311" width="150" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="wuVq5oLKL7Pe9Ko5TpLM-6" value="API Gateway" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="315" y="311" width="150" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="wuVq5oLKL7Pe9Ko5TpLM-7" value="CRM Service" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="224" y="430" width="147" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="wuVq5oLKL7Pe9Ko5TpLM-8" value="PostgreSQL DB" style="shape=cylinder3;boundedLbl=1;backgroundOutline=1;size=10;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="163" y="549" width="117" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="wuVq5oLKL7Pe9Ko5TpLM-9" value="Audit Log - ELK" style="shape=cylinder3;boundedLbl=1;backgroundOutline=1;size=10;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="421" y="419" width="124" height="76" as="geometry" />
+        </mxCell>
+        <mxCell id="wuVq5oLKL7Pe9Ko5TpLM-10" value="Data Lake" style="shape=cylinder3;boundedLbl=1;backgroundOutline=1;size=10;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="357" y="552" width="86" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="wuVq5oLKL7Pe9Ko5TpLM-11" value="1. Вводит PII/PHI HTTPS" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=1;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1" source="wuVq5oLKL7Pe9Ko5TpLM-3" target="wuVq5oLKL7Pe9Ko5TpLM-4">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wuVq5oLKL7Pe9Ko5TpLM-12" value="2. Auth - OAuth2" style="curved=1;startArrow=none;endArrow=block;exitX=0.22;exitY=1;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1" source="wuVq5oLKL7Pe9Ko5TpLM-4" target="wuVq5oLKL7Pe9Ko5TpLM-5">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="190" y="232" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wuVq5oLKL7Pe9Ko5TpLM-13" value="3. Запрос с тегами PII, PHI" style="curved=1;startArrow=none;endArrow=block;exitX=0.78;exitY=1;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1" source="wuVq5oLKL7Pe9Ko5TpLM-4" target="wuVq5oLKL7Pe9Ko5TpLM-6">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="390" y="232" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wuVq5oLKL7Pe9Ko5TpLM-14" value="4. Запись в CRM" style="curved=1;startArrow=none;endArrow=block;exitX=0.19;exitY=1;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1" source="wuVq5oLKL7Pe9Ko5TpLM-6" target="wuVq5oLKL7Pe9Ko5TpLM-7">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="298" y="392" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wuVq5oLKL7Pe9Ko5TpLM-15" value="5. TDE" style="curved=1;startArrow=none;endArrow=block;exitX=0.29;exitY=1;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1" source="wuVq5oLKL7Pe9Ko5TpLM-7" target="wuVq5oLKL7Pe9Ko5TpLM-8">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="222" y="522" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wuVq5oLKL7Pe9Ko5TpLM-16" value="6. Лог доступа" style="curved=1;startArrow=none;endArrow=block;exitX=0.81;exitY=1;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1" source="wuVq5oLKL7Pe9Ko5TpLM-6" target="wuVq5oLKL7Pe9Ko5TpLM-9">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="483" y="392" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wuVq5oLKL7Pe9Ko5TpLM-17" value="7. Аноним. ETL" style="curved=1;startArrow=none;endArrow=block;exitX=0.79;exitY=1;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1" source="wuVq5oLKL7Pe9Ko5TpLM-7" target="wuVq5oLKL7Pe9Ko5TpLM-10">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="400" y="522" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
