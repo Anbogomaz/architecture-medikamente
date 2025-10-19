@@ -1,0 +1,95 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/28.0.6 Chrome/138.0.7204.100 Electron/37.2.3 Safari/537.36" version="28.0.6">
+  <diagram name="Page-1" id="XayPMRiw3qOAv3eiARhu">
+    <mxGraphModel dx="965" dy="718" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="QjuNqPt2rCo5erqLADIg-1" value="Система &#39;Медикаменте&#39; (To-Be)" style="whiteSpace=wrap;strokeWidth=2;verticalAlign=top;" vertex="1" parent="1">
+          <mxGeometry x="20" y="286" width="627" height="472" as="geometry" />
+        </mxCell>
+        <mxCell id="QjuNqPt2rCo5erqLADIg-2" value="Внешние субъекты" style="whiteSpace=wrap;strokeWidth=2;verticalAlign=top;" vertex="1" parent="1">
+          <mxGeometry x="137" y="20" width="363" height="212" as="geometry" />
+        </mxCell>
+        <mxCell id="QjuNqPt2rCo5erqLADIg-3" value="Patient" style="rounded=1;arcSize=20;strokeWidth=2" vertex="1" parent="1">
+          <mxGeometry x="283" y="45" width="81" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="QjuNqPt2rCo5erqLADIg-4" value="Payment Portal API" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="225" y="153" width="196" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="QjuNqPt2rCo5erqLADIg-5" value="Keycloak IdP" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="148" y="311" width="150" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="QjuNqPt2rCo5erqLADIg-6" value="API Gateway" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="348" y="311" width="150" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="QjuNqPt2rCo5erqLADIg-7" value="Payment Gateway" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="226" y="430" width="189" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="QjuNqPt2rCo5erqLADIg-8" value="PostgreSQL DB" style="shape=cylinder3;boundedLbl=1;backgroundOutline=1;size=10;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="163" y="549" width="117" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="QjuNqPt2rCo5erqLADIg-9" value="1С:Бухгалтерия" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="331" y="560" width="175" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="QjuNqPt2rCo5erqLADIg-10" value="1С:Торговля и склад" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="311" y="679" width="214" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="QjuNqPt2rCo5erqLADIg-11" value="Audit Log - ELK" style="shape=cylinder3;boundedLbl=1;backgroundOutline=1;size=10;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="482" y="419" width="124" height="76" as="geometry" />
+        </mxCell>
+        <mxCell id="QjuNqPt2rCo5erqLADIg-12" value="1. Оплата HTTPS" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=1;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1" source="QjuNqPt2rCo5erqLADIg-3" target="QjuNqPt2rCo5erqLADIg-4">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QjuNqPt2rCo5erqLADIg-13" value="2. Auth - OAuth2" style="curved=1;startArrow=none;endArrow=block;exitX=0.24;exitY=1;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1" source="QjuNqPt2rCo5erqLADIg-4" target="QjuNqPt2rCo5erqLADIg-5">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="223" y="232" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QjuNqPt2rCo5erqLADIg-14" value="3. Запрос с тегом FINANCIAL" style="curved=1;startArrow=none;endArrow=block;exitX=0.77;exitY=1;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1" source="QjuNqPt2rCo5erqLADIg-4" target="QjuNqPt2rCo5erqLADIg-6">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="423" y="232" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QjuNqPt2rCo5erqLADIg-15" value="4. Создать платеж" style="curved=1;startArrow=none;endArrow=block;exitX=0.16;exitY=1;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1" source="QjuNqPt2rCo5erqLADIg-6" target="QjuNqPt2rCo5erqLADIg-7">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="320" y="392" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QjuNqPt2rCo5erqLADIg-16" value="5. TDE" style="curved=1;startArrow=none;endArrow=block;exitX=0.28;exitY=1;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1" source="QjuNqPt2rCo5erqLADIg-7" target="QjuNqPt2rCo5erqLADIg-8">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="222" y="522" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QjuNqPt2rCo5erqLADIg-17" value="6. Интеграция" style="curved=1;startArrow=none;endArrow=block;exitX=0.71;exitY=1;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1" source="QjuNqPt2rCo5erqLADIg-7" target="QjuNqPt2rCo5erqLADIg-9">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="418" y="522" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QjuNqPt2rCo5erqLADIg-18" value="7. Обмен данных" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=1;entryX=0.5;entryY=-0.01;rounded=0;" edge="1" parent="1" source="QjuNqPt2rCo5erqLADIg-9" target="QjuNqPt2rCo5erqLADIg-10">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QjuNqPt2rCo5erqLADIg-19" value="8. Лог доступа" style="curved=1;startArrow=none;endArrow=block;exitX=0.9;exitY=1;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1" source="QjuNqPt2rCo5erqLADIg-6" target="QjuNqPt2rCo5erqLADIg-11">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="544" y="392" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

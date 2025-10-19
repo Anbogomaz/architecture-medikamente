@@ -1,0 +1,76 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/28.0.6 Chrome/138.0.7204.100 Electron/37.2.3 Safari/537.36" version="28.0.6">
+  <diagram name="Page-1" id="kSK7ZTi8e2T5q-DhuUmW">
+    <mxGraphModel dx="2132" dy="1324" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="rFkzC2QhwealSqhgBV9Q-1" value="Система &#39;Медикаменте&#39; (As-Is)" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="20" y="286" width="509" height="388" as="geometry" />
+        </mxCell>
+        <mxCell id="rFkzC2QhwealSqhgBV9Q-2" value="File System (Общий диск)" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="40" y="311" width="469" height="230" as="geometry" />
+        </mxCell>
+        <mxCell id="rFkzC2QhwealSqhgBV9Q-3" value="Внешние субъекты" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="81" y="20" width="354" height="212" as="geometry" />
+        </mxCell>
+        <mxCell id="rFkzC2QhwealSqhgBV9Q-4" value="Patient" style="rounded=1;arcSize=20;strokeWidth=2" vertex="1" parent="1">
+          <mxGeometry x="222" y="45" width="81" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="rFkzC2QhwealSqhgBV9Q-5" value="Administrator" style="rounded=1;arcSize=20;strokeWidth=2" vertex="1" parent="1">
+          <mxGeometry x="199" y="153" width="128" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="rFkzC2QhwealSqhgBV9Q-6" value="Patients.xlsx" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="75" y="336" width="151" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="rFkzC2QhwealSqhgBV9Q-7" value="Data File 1.pdf/jpg" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="276" y="336" width="198" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="rFkzC2QhwealSqhgBV9Q-8" value="FileServer" style="rounded=1;arcSize=20;strokeWidth=2" vertex="1" parent="1">
+          <mxGeometry x="212" y="462" width="102" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="rFkzC2QhwealSqhgBV9Q-9" value="Doctor" style="rounded=1;arcSize=20;strokeWidth=2" vertex="1" parent="1">
+          <mxGeometry x="224" y="595" width="77" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="rFkzC2QhwealSqhgBV9Q-10" value="1. Предоставляет PII/PHI" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=1;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1" source="rFkzC2QhwealSqhgBV9Q-4" target="rFkzC2QhwealSqhgBV9Q-5">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rFkzC2QhwealSqhgBV9Q-11" value="2. Вносит данные в Excel" style="curved=1;startArrow=none;endArrow=block;exitX=0.04;exitY=1;rounded=0;" edge="1" parent="1" source="rFkzC2QhwealSqhgBV9Q-5">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="150" y="232" />
+            </Array>
+            <mxPoint x="151" y="336" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rFkzC2QhwealSqhgBV9Q-12" value="3. Сканирует доп. формы" style="curved=1;startArrow=none;endArrow=block;exitX=0.95;exitY=1;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1" source="rFkzC2QhwealSqhgBV9Q-5" target="rFkzC2QhwealSqhgBV9Q-7">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="375" y="232" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rFkzC2QhwealSqhgBV9Q-13" value="Хранится на" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=1;entryX=0.03;entryY=0;rounded=0;" edge="1" parent="1" source="rFkzC2QhwealSqhgBV9Q-6" target="rFkzC2QhwealSqhgBV9Q-8">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="150" y="426" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rFkzC2QhwealSqhgBV9Q-14" value="Хранится на" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=1;entryX=0.97;entryY=0;rounded=0;" edge="1" parent="1" source="rFkzC2QhwealSqhgBV9Q-7" target="rFkzC2QhwealSqhgBV9Q-8">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="375" y="426" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rFkzC2QhwealSqhgBV9Q-15" value="4. Читает файл" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=1;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1" source="rFkzC2QhwealSqhgBV9Q-8" target="rFkzC2QhwealSqhgBV9Q-9">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
